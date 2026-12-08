@@ -1,4 +1,17 @@
+# Variables d'environnement locales (ne jamais versionner)
 .env
+**/.env
+
+# Cache Python
 __pycache__/
-*.pyc
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Environnements virtuels Python
 .venv/
+venv/
+env/
+**/.venv/
+**/venv/
+**/env/
